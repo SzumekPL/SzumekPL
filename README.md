@@ -2,7 +2,7 @@
 
 I take C libraries that everybody uses and give them a small C++ front: one header, errors as values, nothing to free. Each one is compared with its C original, 5.9 million cases so far. Each tree in the picture above is one library; the one in the light is libharu, the largest.
 
-<picture><source media="(max-width: 1011px)" width="100%" srcset="img/terminal-small.svg"><img src="img/terminal.svg" alt="An AI agent wraps a C library, breaks the wrapper on purpose and compares it with C"></picture>
+<picture><source media="(max-width: 1011px)" width="100%" srcset="img/terminal-small.svg"><img src="img/terminal.svg" alt="An AI agent wraps a C library and compares it with C"></picture>
 
 ## Libraries
 
